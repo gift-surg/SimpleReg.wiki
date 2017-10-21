@@ -1,4 +1,4 @@
-# Installation Instructions
+# Installation Instructions of SimpleReg Dependencies
 
 * Required tools and libraries
   * [NiftyReg][niftyreg]
@@ -11,6 +11,14 @@
   * [FSL][fsl-install]
   * [Convert3D-installer][convert3d-install] or [Convert3D-from-source][convert3d-source]
   * [ITK-SNAP][itksnap-install]
+
+After installation, please make sure that 
+* `reg_aladin`, `reg_f3d`
+* `flirt`, `bet`
+* `c3d_affine_tool`
+* `itksnap`
+
+can be called from the command line
 
 [niftyreg]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/home
 [niftyreg-install]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/install
