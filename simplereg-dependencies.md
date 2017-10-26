@@ -5,7 +5,7 @@ Required tools and libraries:
 * [NiftyReg][niftyreg]
 * [FSL][fsl]
 * [Convert3D][convert3d]
-* [ITK_NiftyMIC][itkniftymic-install] (or (Wrap)ITK)
+* [ITK_NiftyMIC][itkniftymic-install]
 
 Optional tools and libraries are
 * [ITK-SNAP][itksnap] (used for interactive visualization)
@@ -15,7 +15,7 @@ Optional tools and libraries are
   * [NiftyReg][niftyreg-install]
   * [FSL][fsl-install]
   * [Convert3D-installer][convert3d-install] or [Convert3D-from-source][convert3d-source]
-  * [ITK_NiftyMIC][itkniftymic-install]: The installation of ITK_NiftyMIC is recommended and certainly required in case of using [NiftyMIC][niftymic]. Otherwise `pip install itk` might be sufficient for most of the functionality of SimpleReg.
+  * [ITK_NiftyMIC][itkniftymic-install]
   * [ITK-SNAP][itksnap-install]
 
 After installation, please make sure that 
@@ -24,7 +24,7 @@ After installation, please make sure that
 * `c3d_affine_tool`
 * `itksnap`
 
-can be called from the command line
+can be called from the command line.
 
 [niftyreg]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/home
 [niftyreg-install]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/install
