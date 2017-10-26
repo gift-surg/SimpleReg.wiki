@@ -1,16 +1,16 @@
 # Installation Instructions of SimpleReg Dependencies
 
-## Dependencies
+### Dependencies
 Required tools and libraries:
 * [NiftyReg][niftyreg]
 * [FSL][fsl]
 * [Convert3D][convert3d]
 * [ITK_NiftyMIC][itkniftymic-install]
 
-Optional tools and libraries are
+Recommended, but optional, tools and libraries are
 * [ITK-SNAP][itksnap] (used for interactive visualization)
 
-## Guidelines for installation
+### Guidelines for installation
 
   * [NiftyReg][niftyreg-install]
   * [FSL][fsl-install]
@@ -22,6 +22,8 @@ After installation, please make sure that
 * `reg_aladin`, `reg_f3d`
 * `flirt`, `bet`
 * `c3d_affine_tool`
+
+and, optionally,
 * `itksnap`
 
 can be called from the command line.
