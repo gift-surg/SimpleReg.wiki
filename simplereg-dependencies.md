@@ -30,8 +30,8 @@ can be called from the command line.
 
 [niftyreg]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/home
 [niftyreg-install]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/install
-[niftymic]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/NiftyMIC/
-[itkniftymic-install]: https://cmiclab.cs.ucl.ac.uk/GIFT-Surg/ITK_NiftyMIC/wikis/home
+[niftymic]: https://github.com/gift-surg/NiftyMIC/
+[itkniftymic-install]: https://github.com/gift-surg/ITK_NiftyMIC/wikis/home
 [fsl]: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
 [fsl-install]: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FslInstallation
 [convert3d]: http://www.itksnap.org/pmwiki/pmwiki.php?n=Convert3D.Convert3D
