@@ -2,13 +2,13 @@
 
 ### Dependencies
 Required tools and libraries:
-* [NiftyReg][niftyreg]
-* [FSL][fsl]
-* [Convert3D][convert3d]
+* [NiftyReg][niftyreg] [tested version: 1.5.51]
+* [FSL][fsl] [tested version: 5.0.10]
+* [Convert3D][convert3d] [tested version: 1.0]
 * [ITK_NiftyMIC][itkniftymic-install]
 
 Recommended, but optional, tools and libraries are
-* [ITK-SNAP][itksnap] (used for interactive visualization)
+* [ITK-SNAP][itksnap] (used for interactive visualization) [tested version: 3.6.0]
 
 ### Guidelines for installation
 
