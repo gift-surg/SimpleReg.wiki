@@ -28,8 +28,8 @@ and, optionally,
 
 can be called from the command line.
 
-[niftyreg]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/home
-[niftyreg-install]: https://cmiclab.cs.ucl.ac.uk/mmodat/niftyreg/wikis/install
+[niftyreg]: https://github.com/KCL-BMEIS/niftyreg/wiki
+[niftyreg-install]: https://github.com/KCL-BMEIS/niftyreg/wiki/install
 [niftymic]: https://github.com/gift-surg/NiftyMIC/
 [itkniftymic-install]: https://github.com/gift-surg/ITK_NiftyMIC/wikis/home
 [fsl]: https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/
