@@ -8,7 +8,7 @@ Required tools and libraries:
 * [ITK_NiftyMIC][itkniftymic-install]
 
 Recommended, but optional, tools and libraries are
-* [ITK-SNAP][itksnap]: Used for interactive visualization (tested version: 3.6.0)
+* [ITK-SNAP][itksnap]: Used for interactive visualization (tested version: 3.6.0 and 3.8.0-beta)
 
 ### Guidelines for installation
 
